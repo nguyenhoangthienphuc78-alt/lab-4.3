@@ -11,7 +11,7 @@ public class ProductService : IProductService
     public ProductService(ILogger<ProductService> logger)
     {
         _logger = logger;
-        _products.Add(new Product(1, "Sample Product", 9.99m));
+        _products.Add(new Product(1, "Sample Product", 99.99m));
     }
 
     public Task<IEnumerable<ProductDto>> GetAllAsync(CancellationToken cancellationToken)
